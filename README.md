@@ -21,7 +21,7 @@ Currently in my "building things to avoid writing my dissertation" era.
 ### 💬 Daily Quote
 
 <!-- QUOTE_START -->
-> "They said they'd keep my resume on file. It's been 8 months."
+> "I don't have imposter syndrome. I have imposter certainty."
 <!-- QUOTE_END -->
 
 ---
