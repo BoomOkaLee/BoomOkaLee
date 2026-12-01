@@ -21,7 +21,7 @@ Currently in my "building things to avoid writing my dissertation" era.
 ### 💬 Daily Quote
 
 <!-- QUOTE_START -->
-> "Office hours with my advisor: a masterclass in vague feedback."
+> "Currently in a toxic relationship with my literature review."
 <!-- QUOTE_END -->
 
 ---
