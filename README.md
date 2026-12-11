@@ -21,7 +21,7 @@ Currently in my "building things to avoid writing my dissertation" era.
 ### 💬 Daily Quote
 
 <!-- QUOTE_START -->
-> "Dissertation progress: 3 pages written, 47 tabs open."
+> "Saving the world, one failed experiment at a time."
 <!-- QUOTE_END -->
 
 ---
