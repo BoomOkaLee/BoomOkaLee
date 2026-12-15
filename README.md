@@ -21,7 +21,7 @@ Currently in my "building things to avoid writing my dissertation" era.
 ### 💬 Daily Quote
 
 <!-- QUOTE_START -->
-> "Stack Overflow has never let me down. Unlike job applications."
+> "I have transferable skills. Apparently they don't transfer anywhere."
 <!-- QUOTE_END -->
 
 ---
