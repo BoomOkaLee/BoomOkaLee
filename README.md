@@ -21,7 +21,7 @@ Currently in my "building things to avoid writing my dissertation" era.
 ### 💬 Daily Quote
 
 <!-- QUOTE_START -->
-> "My methodology is sound. My sanity is not."
+> "Building things to avoid writing my dissertation since 2024."
 <!-- QUOTE_END -->
 
 ---
