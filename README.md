@@ -21,7 +21,7 @@ Currently in my "building things to avoid writing my dissertation" era.
 ### 💬 Daily Quote
 
 <!-- QUOTE_START -->
-> "Building things to avoid writing my dissertation since 2024."
+> "Dissertation progress: 3 pages written, 47 tabs open."
 <!-- QUOTE_END -->
 
 ---
